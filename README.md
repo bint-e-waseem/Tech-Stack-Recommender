@@ -1,10 +1,6 @@
 # Tech-Stack-Recommender
 Tech Stack Recommender
 
-A content-based recommendation engine built with TF-IDF and Cosine Similarity
-
-Project 3 — AI Recommendation Logic | DecodeLabs AI Engineering Track (2026)
-
 Overview
 
 This project maps a user's raw technical skills to their most relevant career paths, using the same core mathematical principles that power real-world recommendation systems at companies like Netflix and Amazon.
